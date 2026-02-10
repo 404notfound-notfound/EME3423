@@ -8,7 +8,7 @@ while True:
 
     img2 = cv2.flip(ori,1)
     img3 = cv2.flip(ori,0)
-    img4 = cv2.flip(ori,0)
+    img4 = cv2.flip(img2,0)
 
     com1 = np.concatenate((ori,img2),1)
     com2 = np.concatenate((img3,img4),1)
